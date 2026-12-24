@@ -1,0 +1,225 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  schemas  = ["portfolio"]
+}
+
+enum InterestKind {
+  LEARNING
+  INTEREST
+  SOFT_SKILL
+
+  @@schema("portfolio")
+}
+
+model Profile {
+  id              String   @id @default("main")
+  createdAt       DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt       DateTime @updatedAt @db.Timestamptz(3)
+  firstName       String
+  lastName        String
+  fullName        String
+  bio             String
+  city            String
+  country         String
+  timeZone        String
+  languages       String[]
+  workPreferences String[]
+  availability    String?
+  portrait        String?
+  logo            String?
+  background      String?
+  cvUrl           String?
+  email           String
+  whatsapp        String?
+  contactIntro    String
+  contactTags     String[]
+
+  @@map("profiles")
+  @@schema("portfolio")
+}
+
+model Role {
+  id        String   @id @default(uuid()) @db.Uuid
+  sortOrder Int      @default(0)
+  published Boolean  @default(false)
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @db.Timestamptz(3)
+  title     String
+
+  @@map("roles")
+  @@schema("portfolio")
+}
+
+model SocialLink {
+  id        String   @id @default(uuid()) @db.Uuid
+  sortOrder Int      @default(0)
+  published Boolean  @default(false)
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @db.Timestamptz(3)
+  name      String
+  href      String
+  color     String?
+
+  @@map("social_links")
+  @@schema("portfolio")
+}
+
+model Education {
+  id          String   @id @default(uuid()) @db.Uuid
+  sortOrder   Int      @default(0)
+  published   Boolean  @default(false)
+  createdAt   DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt   DateTime @updatedAt @db.Timestamptz(3)
+  title       String
+  institution String
+  date        String
+  current     Boolean  @default(false)
+  badges      String[]
+  icon        String?
+
+  @@map("education")
+  @@schema("portfolio")
+}
+
+model Interest {
+  id        String       @id @default(uuid()) @db.Uuid
+  sortOrder Int          @default(0)
+  published Boolean      @default(false)
+  createdAt DateTime     @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime     @updatedAt @db.Timestamptz(3)
+  kind      InterestKind
+  name      String
+  icon      String?
+  color     String?
+
+  @@map("interests")
+  @@schema("portfolio")
+}
+
+model Volunteer {
+  id           String           @id @default(uuid()) @db.Uuid
+  sortOrder    Int              @default(0)
+  published    Boolean          @default(false)
+  createdAt    DateTime         @default(now()) @db.Timestamptz(3)
+  updatedAt    DateTime         @updatedAt @db.Timestamptz(3)
+  organization String
+  role         String
+  icon         String?
+  linkedin     String?
+  images       VolunteerImage[]
+
+  @@map("volunteering")
+  @@schema("portfolio")
+}
+
+model VolunteerImage {
+  id          String    @id @default(uuid()) @db.Uuid
+  sortOrder   Int       @default(0)
+  published   Boolean   @default(false)
+  createdAt   DateTime  @default(now()) @db.Timestamptz(3)
+  updatedAt   DateTime  @updatedAt @db.Timestamptz(3)
+  src         String
+  caption     String?
+  volunteerId String    @db.Uuid
+  volunteer   Volunteer @relation(fields: [volunteerId], references: [id], onDelete: Cascade)
+
+  @@index([volunteerId])
+  @@map("volunteer_images")
+  @@schema("portfolio")
+}
+
+model SkillCategory {
+  id        String   @id @default(uuid()) @db.Uuid
+  sortOrder Int      @default(0)
+  published Boolean  @default(false)
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @db.Timestamptz(3)
+  title     String   @unique
+  skills    Skill[]
+
+  @@map("skill_categories")
+  @@schema("portfolio")
+}
+
+model Skill {
+  id         String        @id @default(uuid()) @db.Uuid
+  sortOrder  Int           @default(0)
+  published  Boolean       @default(false)
+  createdAt  DateTime      @default(now()) @db.Timestamptz(3)
+  updatedAt  DateTime      @updatedAt @db.Timestamptz(3)
+  name       String
+  src        String?
+  icon       String?
+  color      String?
+  categoryId String        @db.Uuid
+  category   SkillCategory @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  projects   Project[]
+
+  @@unique([categoryId, name])
+  @@map("skills")
+  @@schema("portfolio")
+}
+
+model Certification {
+  id         String    @id @default(uuid()) @db.Uuid
+  sortOrder  Int       @default(0)
+  published  Boolean   @default(false)
+  createdAt  DateTime  @default(now()) @db.Timestamptz(3)
+  updatedAt  DateTime  @updatedAt @db.Timestamptz(3)
+  title      String
+  issuer     String
+  preview    String
+  pdf        String?
+  credential String?
+  issuedAt   DateTime? @db.Date
+
+  @@map("certifications")
+  @@schema("portfolio")
+}
+
+model Project {
+  id          String   @id @default(uuid()) @db.Uuid
+  sortOrder   Int      @default(0)
+  published   Boolean  @default(false)
+  createdAt   DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt   DateTime @updatedAt @db.Timestamptz(3)
+  title       String
+  description String?
+  url         String?
+  repository  String?
+  image       String?
+  skills      Skill[]
+
+  @@map("projects")
+  @@schema("portfolio")
+}
+
+model BlogPost {
+  id          String    @id @default(uuid()) @db.Uuid
+  sortOrder   Int       @default(0)
+  published   Boolean   @default(false)
+  createdAt   DateTime  @default(now()) @db.Timestamptz(3)
+  updatedAt   DateTime  @updatedAt @db.Timestamptz(3)
+  title       String
+  slug        String    @unique
+  body        String
+  excerpt     String?
+  image       String?
+  publishedAt DateTime?
+
+  @@map("blog_posts")
+  @@schema("portfolio")
+}
+
+model SeedHistory {
+  key       String   @id
+  appliedAt DateTime @default(now())
+
+  @@map("seed_history")
+  @@schema("portfolio")
+}
