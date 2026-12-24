@@ -1,0 +1,653 @@
+{
+  "profile": {
+    "firstName": "Janith",
+    "lastName": "Warapitiya",
+    "fullName": "Warapitiyage Lakshan Janith Chamodya Warapitiya",
+    "bio": "I’m a third-year Software Engineering undergraduate at Sabaragamuwa University of Sri Lanka. My goal is to work as a software engineer building full-stack web applications and mobile apps.",
+    "city": "Nochchiyagama",
+    "country": "Sri Lanka",
+    "timeZone": "Asia/Colombo",
+    "languages": [
+      "English",
+      "Sinhala"
+    ],
+    "workPreferences": [
+      "Remote",
+      "On-site",
+      "Hybrid"
+    ],
+    "availability": "Open to Opportunities",
+    "portrait": "/image.png",
+    "logo": "/logo.png",
+    "background": "/bg.jpg",
+    "email": "warapitiyalakshan@gmail.com",
+    "whatsapp": "+94703891153",
+    "contactIntro": "Have a project in mind or a role on your team? I’d love to hear from you.",
+    "contactTags": [
+      "Internships",
+      "Freelance",
+      "Collaborations",
+      "Remote",
+      "On-site",
+      "Hybrid"
+    ]
+  },
+  "roles": [
+    {
+      "title": "Aspiring Full-stack Developer"
+    },
+    {
+      "title": "Aspiring Mobile App Developer"
+    },
+    {
+      "title": "Software Engineering Undergraduate"
+    },
+    {
+      "title": "Graphic Designer"
+    }
+  ],
+  "socialLinks": [
+    {
+      "name": "LinkedIn",
+      "href": "https://www.linkedin.com/in/janith-warapitiya/",
+      "color": "#0a66c2"
+    },
+    {
+      "name": "GitHub",
+      "href": "https://github.com/janith230528",
+      "color": "#fff"
+    },
+    {
+      "name": "Facebook",
+      "href": "https://web.facebook.com/janith.chamodya.warapitiya",
+      "color": "#1877f2"
+    }
+  ],
+  "education": [
+    {
+      "icon": "GraduationCap",
+      "date": "2024 – Present",
+      "current": true,
+      "title": "BSc Honours in Software Engineering",
+      "institution": "Sabaragamuwa University of Sri Lanka",
+      "badges": [
+        "3rd Year",
+        "Expected graduation 2028"
+      ]
+    },
+    {
+      "icon": "BookOpen",
+      "date": "2022",
+      "title": "G.C.E. Advanced Level",
+      "institution": "A/Mahasen National College, Rajanganaya",
+      "badges": [
+        "Physical Science",
+        "2 Bs",
+        "1 C"
+      ]
+    },
+    {
+      "icon": "School",
+      "date": "2019",
+      "title": "G.C.E. Ordinary Level",
+      "institution": "A/Mahasen National College, Rajanganaya",
+      "badges": [
+        "9 As"
+      ]
+    }
+  ],
+  "interests": [
+    {
+      "kind": "LEARNING",
+      "name": "Full-stack web development",
+      "icon": "Monitor",
+      "color": "#7dd3fc"
+    },
+    {
+      "kind": "LEARNING",
+      "name": "Mobile app development",
+      "icon": "Smartphone",
+      "color": "#6ee7b7"
+    },
+    {
+      "kind": "INTEREST",
+      "name": "Software engineering",
+      "icon": "CodeXml",
+      "color": "#7dd3fc"
+    },
+    {
+      "kind": "INTEREST",
+      "name": "Full-stack web development",
+      "icon": "Layers",
+      "color": "#c4b5fd"
+    },
+    {
+      "kind": "INTEREST",
+      "name": "Mobile app development",
+      "icon": "Smartphone",
+      "color": "#6ee7b7"
+    },
+    {
+      "kind": "INTEREST",
+      "name": "AI & machine learning",
+      "icon": "BrainCircuit",
+      "color": "#f9a8d4"
+    },
+    {
+      "kind": "INTEREST",
+      "name": "Cloud computing",
+      "icon": "Cloud",
+      "color": "#67e8f9"
+    },
+    {
+      "kind": "INTEREST",
+      "name": "Graphic design",
+      "icon": "Palette",
+      "color": "#fcd98d"
+    },
+    {
+      "kind": "INTEREST",
+      "name": "Open source",
+      "icon": "GitFork",
+      "color": "#86efac"
+    },
+    {
+      "kind": "SOFT_SKILL",
+      "name": "Problem solving",
+      "icon": "Lightbulb",
+      "color": "#fcd98d"
+    },
+    {
+      "kind": "SOFT_SKILL",
+      "name": "Teamwork",
+      "icon": "UsersRound",
+      "color": "#67e8f9"
+    },
+    {
+      "kind": "SOFT_SKILL",
+      "name": "Communication",
+      "icon": "MessageCircle",
+      "color": "#7dd3fc"
+    },
+    {
+      "kind": "SOFT_SKILL",
+      "name": "Critical thinking",
+      "icon": "Brain",
+      "color": "#c4b5fd"
+    },
+    {
+      "kind": "SOFT_SKILL",
+      "name": "Adaptability",
+      "icon": "RefreshCw",
+      "color": "#6ee7b7"
+    },
+    {
+      "kind": "SOFT_SKILL",
+      "name": "Time management",
+      "icon": "Clock",
+      "color": "#fda4af"
+    },
+    {
+      "kind": "SOFT_SKILL",
+      "name": "Creativity",
+      "icon": "Sparkles",
+      "color": "#f9a8d4"
+    },
+    {
+      "kind": "SOFT_SKILL",
+      "name": "Leadership",
+      "icon": "Crown",
+      "color": "#dcc88c"
+    }
+  ],
+  "volunteering": [
+    {
+      "organization": "IEEE WIE Student Branch Affinity Group Of SUSL",
+      "role": "Graphic Designer",
+      "icon": "Palette",
+      "linkedin": "https://lnkd.in/p/gKcaxb_j",
+      "images": [
+        {
+          "src": "/ieeewie.jpeg",
+          "caption": "Design team for HOPE 2.0, Chapter 4 – Lighting Up Minds with AI."
+        },
+        {
+          "src": "/ieeewiecertificate.jpeg",
+          "caption": "Certificate of appreciation for helping host the IEEE WIE STAR Program."
+        }
+      ]
+    },
+    {
+      "organization": "Society of Computer Sciences - SUSL",
+      "role": "Graphic Designer",
+      "icon": "Palette",
+      "linkedin": "https://lnkd.in/p/gTvF-bc6",
+      "images": [
+        {
+          "src": "/socs.jpeg",
+          "caption": "Recognition for my graphic design work on TechTalk v3.0."
+        }
+      ]
+    },
+    {
+      "organization": "Faculty of Computing - Sabaragamuwa University of Sri Lanka",
+      "role": "Student Volunteer",
+      "icon": "HandHeart",
+      "linkedin": "https://lnkd.in/p/g5mFC5Fs",
+      "images": [
+        {
+          "src": "/sipmansala.jpeg",
+          "caption": "Teaching active and passive voice during a Sipmansala English lesson."
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "title": "Programming Languages",
+      "skills": [
+        {
+          "name": "C",
+          "color": "#65aaff",
+          "src": "/free-c-icon-svg-download-png-1175247.png"
+        },
+        {
+          "name": "Java",
+          "color": "#e76f00",
+          "src": "/java.png"
+        },
+        {
+          "name": "Python",
+          "color": "#ffe052",
+          "src": "/python.png"
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f7df1e",
+          "src": "/javascript-logo-javascript-icon-transparent-free-png.png"
+        }
+      ]
+    },
+    {
+      "title": "Frontend",
+      "skills": [
+        {
+          "name": "HTML5",
+          "color": "#e44d26",
+          "src": "/html.png"
+        },
+        {
+          "name": "CSS3",
+          "color": "#2699ee",
+          "src": "/css.png"
+        },
+        {
+          "name": "React",
+          "color": "#61dafb",
+          "src": "/react.png"
+        },
+        {
+          "name": "Tailwind CSS",
+          "color": "#38bdf8",
+          "src": "/tailwind_css.png"
+        },
+        {
+          "name": "Bootstrap",
+          "color": "#a778ff",
+          "src": "/bootstrap.png"
+        }
+      ]
+    },
+    {
+      "title": "Backend",
+      "skills": [
+        {
+          "name": "Node.js",
+          "color": "#83cd29",
+          "src": "/nodejs.png"
+        },
+        {
+          "name": "PHP",
+          "color": "#a3ace8",
+          "src": "/php.png"
+        },
+        {
+          "name": "Express.js",
+          "color": "#ffffff",
+          "src": "/express.svg"
+        }
+      ]
+    },
+    {
+      "title": "Database",
+      "skills": [
+        {
+          "name": "MongoDB",
+          "color": "#55b94b",
+          "src": "/moongodb.png"
+        },
+        {
+          "name": "MySQL",
+          "color": "#f29111",
+          "src": "/mysql-logo.svg"
+        }
+      ]
+    },
+    {
+      "title": "Design Tools",
+      "skills": [
+        {
+          "name": "Figma",
+          "color": "#a259ff",
+          "src": "/figma.png"
+        },
+        {
+          "name": "Adobe Illustrator",
+          "color": "#ff9a00",
+          "src": "/illustrator.png"
+        },
+        {
+          "name": "Adobe Photoshop",
+          "color": "#31a8ff",
+          "src": "/photoshop.png"
+        },
+        {
+          "name": "Canva",
+          "color": "#00c4cc",
+          "src": "/canva.png"
+        }
+      ]
+    },
+    {
+      "title": "Dev Tools & IDEs",
+      "skills": [
+        {
+          "name": "VS Code",
+          "color": "#23a9f2",
+          "src": "/vscode.png"
+        },
+        {
+          "name": "IntelliJ IDEA",
+          "color": "#ff318c",
+          "src": "/intellij.png"
+        },
+        {
+          "name": "PyCharm",
+          "color": "#21d789",
+          "src": "/pycharm.png"
+        },
+        {
+          "name": "Git",
+          "color": "#f05033",
+          "src": "/git.png"
+        },
+        {
+          "name": "GitHub",
+          "color": "#ffffff",
+          "src": "/github.png"
+        },
+        {
+          "name": "Postman",
+          "color": "#ff6c37",
+          "src": "/postman.png"
+        },
+        {
+          "name": "Docker",
+          "color": "#2496ed",
+          "src": "/docker.png"
+        },
+        {
+          "name": "XAMPP",
+          "color": "#fb7a24",
+          "icon": "XAMPP"
+        }
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "title": "API Beginner",
+      "issuer": "Postman",
+      "preview": "/Certificates/api-beginner.1.png",
+      "credential": "https://www.credly.com/badges/4ae9c3ed-2311-4039-aa4b-0fcb28a7f966/linked_in_profile"
+    },
+    {
+      "title": "Google AI Professional Certificate",
+      "issuer": "Google",
+      "pdf": "/Certificates/Google_AI_professional.pdf",
+      "preview": "/Certificates/previews/Google_AI_professional.webp",
+      "credential": "https://coursera.org/verify/professional-cert/TX5G3JC07YHC"
+    },
+    {
+      "title": "AI Fundamentals",
+      "issuer": "Google",
+      "pdf": "/Certificates/AI_fundamentals.pdf",
+      "preview": "/Certificates/previews/AI_fundamentals.webp",
+      "credential": "https://coursera.org/verify/JVLK0IPMQKKI"
+    },
+    {
+      "title": "AI for Brainstorming and Planning",
+      "issuer": "Google",
+      "pdf": "/Certificates/AI_for_brainstorming.pdf",
+      "preview": "/Certificates/previews/AI_for_brainstorming.webp",
+      "credential": "https://coursera.org/verify/6F5GPYAF6OTX"
+    },
+    {
+      "title": "AI for Research and Insights",
+      "issuer": "Google",
+      "pdf": "/Certificates/AI_for_research.pdf",
+      "preview": "/Certificates/previews/AI_for_research.webp",
+      "credential": "https://coursera.org/verify/QNDL2EW2B32R"
+    },
+    {
+      "title": "AI for Writing and Communicating",
+      "issuer": "Google",
+      "pdf": "/Certificates/AI_for_writing.pdf",
+      "preview": "/Certificates/previews/AI_for_writing.webp",
+      "credential": "https://coursera.org/verify/TW3BMT61UJD0"
+    },
+    {
+      "title": "AI for Content Creation",
+      "issuer": "Google",
+      "pdf": "/Certificates/AI_for_content_creation.pdf",
+      "preview": "/Certificates/previews/AI_for_content_creation.webp",
+      "credential": "https://coursera.org/verify/Y36C6AXPINKD"
+    },
+    {
+      "title": "AI for Data Analysis",
+      "issuer": "Google",
+      "pdf": "/Certificates/AI_for_data_analysis.pdf",
+      "preview": "/Certificates/previews/AI_for_data_analysis.webp",
+      "credential": "https://coursera.org/verify/SYF8ALFZNFDQ"
+    },
+    {
+      "title": "AI for App Building",
+      "issuer": "Google",
+      "pdf": "/Certificates/AI_for_app_building.pdf",
+      "preview": "/Certificates/previews/AI_for_app_building.webp",
+      "credential": "https://coursera.org/verify/CRDGJPO8QTRF"
+    },
+    {
+      "title": "AI for App Deployment",
+      "issuer": "Google",
+      "pdf": "/Certificates/AI_for_app_development.pdf",
+      "preview": "/Certificates/previews/AI_for_app_development.webp",
+      "credential": "https://coursera.org/verify/67S0ETIAEW3Y"
+    },
+    {
+      "title": "Start Writing Prompts like a Pro",
+      "issuer": "Google",
+      "pdf": "/Certificates/start_prompting_like_a_pro.pdf",
+      "preview": "/Certificates/previews/start_prompting_like_a_pro.webp",
+      "credential": "https://coursera.org/verify/OSMUAE8EJZXD"
+    },
+    {
+      "title": "Python for Data Science & AI: Hands-On Development",
+      "issuer": "IBM",
+      "pdf": "/Certificates/pythonfordsnai.pdf",
+      "preview": "/Certificates/previews/pythonfordsnai.webp",
+      "credential": "https://coursera.org/verify/GYNY4B81R46E"
+    },
+    {
+      "title": "Developing Back-End Apps with Node.js and Express",
+      "issuer": "IBM",
+      "pdf": "/Certificates/backendappswithnodeandexpress.pdf",
+      "preview": "/Certificates/previews/backendappswithnodeandexpress.webp",
+      "credential": "https://coursera.org/verify/ZK6V7ZIF2C5A"
+    },
+    {
+      "title": "Developing Front-End Apps with React",
+      "issuer": "IBM",
+      "pdf": "/Certificates/developingfrontendappswithreact.pdf",
+      "preview": "/Certificates/previews/developingfrontendappswithreact.webp",
+      "credential": "https://coursera.org/verify/ZCWAF4B2JB7O"
+    },
+    {
+      "title": "Getting Started with Git and GitHub",
+      "issuer": "IBM",
+      "pdf": "/Certificates/Ibm_github.pdf",
+      "preview": "/Certificates/previews/Ibm_github.webp",
+      "credential": "https://coursera.org/verify/W8VOBUKSVBC0"
+    },
+    {
+      "title": "Introduction to HTML, CSS, & JavaScript",
+      "issuer": "IBM",
+      "pdf": "/Certificates/intro_to_htmlcssjs.pdf",
+      "preview": "/Certificates/previews/intro_to_htmlcssjs.webp",
+      "credential": "https://coursera.org/verify/95NXB219JFUA"
+    },
+    {
+      "title": "Introduction to Cloud Computing",
+      "issuer": "IBM",
+      "pdf": "/Certificates/intro_to_cloud_computing.pdf",
+      "preview": "/Certificates/previews/intro_to_cloud_computing.webp",
+      "credential": "https://coursera.org/verify/V0U66GMEYNTN"
+    },
+    {
+      "title": "Introduction to Software Engineering",
+      "issuer": "IBM",
+      "pdf": "/Certificates/Introduction_to_stware_eng.pdf",
+      "preview": "/Certificates/previews/Introduction_to_stware_eng.webp",
+      "credential": "https://coursera.org/verify/5UWXYNS8H9DR"
+    },
+    {
+      "title": "Version Control",
+      "issuer": "Meta",
+      "pdf": "/Certificates/versionControlMeta.pdf",
+      "preview": "/Certificates/previews/versionControlMeta.webp",
+      "credential": "https://coursera.org/verify/J75SNL5JEE7F"
+    },
+    {
+      "title": "Programming with JavaScript",
+      "issuer": "Meta",
+      "pdf": "/Certificates/programmingwithjs.pdf",
+      "preview": "/Certificates/previews/programmingwithjs.webp",
+      "credential": "https://coursera.org/verify/Y3X94NZY8LY4"
+    },
+    {
+      "title": "Introduction to Mobile Development",
+      "issuer": "Meta",
+      "pdf": "/Certificates/Intro_to_mobile_dev.pdf",
+      "preview": "/Certificates/previews/Intro_to_mobile_dev.webp",
+      "credential": "https://coursera.org/verify/S68A0Z5J4O13"
+    },
+    {
+      "title": "AWS ECS Gateway Foundations",
+      "issuer": "Amazon Web Services",
+      "pdf": "/Certificates/awsECSgateway.pdf",
+      "preview": "/Certificates/previews/awsECSgateway.webp"
+    },
+    {
+      "title": "AWS Cloud Practitioner Essentials",
+      "issuer": "Amazon Web Services",
+      "pdf": "/Certificates/Aws.pdf",
+      "preview": "/Certificates/previews/Aws.webp"
+    },
+    {
+      "title": "Introduction to Structured Query Language (SQL)",
+      "issuer": "University of Michigan",
+      "pdf": "/Certificates/sql.pdf",
+      "preview": "/Certificates/previews/sql.webp",
+      "credential": "https://coursera.org/verify/TOH1LSLTCTGZ"
+    },
+    {
+      "title": "Building Web Applications in PHP",
+      "issuer": "University of Michigan",
+      "pdf": "/Certificates/building%20Web%20Applications%20in%20PHP.pdf",
+      "preview": "/Certificates/previews/building%20Web%20Applications%20in%20PHP.webp",
+      "credential": "https://coursera.org/verify/O8QRLZ42J40Z"
+    },
+    {
+      "title": "Containerization and Virtualization Concepts",
+      "issuer": "DataCamp",
+      "pdf": "/Certificates/containerization_and_virtualization_concepts.pdf",
+      "preview": "/Certificates/previews/containerization_and_virtualization_concepts.webp"
+    },
+    {
+      "title": "GitHub Foundations",
+      "issuer": "DataCamp",
+      "pdf": "/Certificates/github_foundations.pdf",
+      "preview": "/Certificates/previews/github_foundations.webp"
+    },
+    {
+      "title": "Git Fundamentals",
+      "issuer": "DataCamp",
+      "pdf": "/Certificates/git_fundamentals.pdf",
+      "preview": "/Certificates/previews/git_fundamentals.webp"
+    },
+    {
+      "title": "Advanced Git",
+      "issuer": "DataCamp",
+      "pdf": "/Certificates/advanced_git.pdf",
+      "preview": "/Certificates/previews/advanced_git.webp"
+    },
+    {
+      "title": "Intermediate Git",
+      "issuer": "DataCamp",
+      "pdf": "/Certificates/Intermediate_git.pdf",
+      "preview": "/Certificates/previews/Intermediate_git.webp"
+    },
+    {
+      "title": "Intermediate GitHub Concepts",
+      "issuer": "DataCamp",
+      "pdf": "/Certificates/intermediate_github_concepts.pdf",
+      "preview": "/Certificates/previews/intermediate_github_concepts.webp"
+    },
+    {
+      "title": "Introduction to Git",
+      "issuer": "DataCamp",
+      "pdf": "/Certificates/Intro_to_git.pdf",
+      "preview": "/Certificates/previews/Intro_to_git.webp"
+    },
+    {
+      "title": "Introduction to GitHub Concepts",
+      "issuer": "DataCamp",
+      "pdf": "/Certificates/intro_to_github_concepts.pdf",
+      "preview": "/Certificates/previews/intro_to_github_concepts.webp"
+    },
+    {
+      "title": "Designing Your First Application on AWS",
+      "issuer": "AWS Student Builder Group at Sabaragamuwa University of Sri Lanka",
+      "pdf": "/Certificates/AWS-2026-S02-093.pdf",
+      "preview": "/Certificates/previews/AWS-2026-S02-093.webp"
+    },
+    {
+      "title": "Artificial Intelligence and Future-Ready Innovation",
+      "issuer": "gapHQ & UNIGAP",
+      "pdf": "/Certificates/Second_webinar-Certificates-62.pdf",
+      "preview": "/Certificates/previews/Second_webinar-Certificates-62.webp"
+    },
+    {
+      "title": "Impact Exchange, Student Research × Sri Lanka’s AI Future",
+      "issuer": "gapHQ & UNIGAP",
+      "pdf": "/Certificates/W1_298.pdf",
+      "preview": "/Certificates/previews/W1_298.webp"
+    },
+    {
+      "title": "Graphic Design – Illustrator Course",
+      "issuer": "PSD Academy",
+      "pdf": "/Certificates/Certificate%20AGD%2014-10.pdf",
+      "preview": "/Certificates/previews/Certificate%20AGD%2014-10.webp"
+    }
+  ]
+}

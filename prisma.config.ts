@@ -4,6 +4,7 @@ import { resolve } from "node:path";
 
 const databaseUrl = new URL(env("DATABASE_URL"));
 
+databaseUrl.searchParams.set("schema", "portfolio");
 databaseUrl.searchParams.set("sslmode", "verify-full");
 
 databaseUrl.searchParams.set(
