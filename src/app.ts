@@ -3,6 +3,7 @@ import cors from "cors";
 import helmet from "helmet";
 import { rateLimit } from "express-rate-limit";
 import { env } from "./config/env.js";
+import routes from "./routes/index.js";
 
 const app = express();
 
@@ -25,21 +26,7 @@ app.use(
   })
 );
 
-app.get("/", (_req, res) => {
-  res.status(200).json({
-    success: true,
-    message: "Janith Warapitiya Portfolio API",
-    version: "1.0.0"
-  });
-});
-
-app.get("/api/v1/health", (_req, res) => {
-  res.status(200).json({
-    success: true,
-    message: "Server is running successfully",
-    timestamp: new Date().toISOString()
-  });
-});
+app.use(routes);
 
 app.use((_req, res) => {
   res.status(404).json({
