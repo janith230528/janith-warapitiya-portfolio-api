@@ -4,7 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+      "dev": "tsx watch src/server.ts",
+      "build": "tsc",
+      "start": "node dist/server.js",
+      "typecheck": "tsc --noEmit"
   },
   "repository": {
     "type": "git",
@@ -16,5 +19,18 @@
   "bugs": {
     "url": "https://github.com/janith230528/janith-warapitiya-portfolio-api/issues"
   },
-  "homepage": "https://github.com/janith230528/janith-warapitiya-portfolio-api#readme"
+  "homepage": "https://github.com/janith230528/janith-warapitiya-portfolio-api#readme",
+  "dependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "zod": "^4.6.7"
+  }
 }
