@@ -6,21 +6,25 @@ node_modules/
 .env.*
 !.env.example
 
-# Build outputs
+# Build output
 dist/
 build/
 
-# Testing
-coverage/
+# Generated Prisma client
+src/generated/prisma/
 
 # Logs
+logs/
 *.log
+
+# Testing
+coverage/
 
 # IDE
 .vscode/
 .idea/
 
-# OS
+# Operating system
 .DS_Store
 Thumbs.db
 
@@ -30,3 +34,6 @@ Thumbs.db
 # Private keys
 *.pem
 *.key
+
+# Temporary files
+tmp/
