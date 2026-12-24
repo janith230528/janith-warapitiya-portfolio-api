@@ -4,6 +4,7 @@
   "description": "",
   "main": "dist/server.js",
   "scripts": {
+    "media:import": "tsx src/scripts/import-media.ts",
     "dev": "tsx watch src/server.ts",
     "build": "tsc",
     "start": "node dist/server.js",
@@ -21,8 +22,10 @@
   },
   "homepage": "https://github.com/janith230528/janith-warapitiya-portfolio-api#readme",
   "dependencies": {
+    "@hyzyla/pdfium": "^3.0.1",
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
+    "@supabase/supabase-js": "^2.121.0",
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.12",
@@ -31,12 +34,18 @@
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "express-rate-limit": "^8.7.6",
+    "file-type": "^22.4.0",
     "helmet": "^9.0.0",
+    "multer": "^2.5.0",
     "pg": "^8.23.1",
     "prisma": "^7.10.1",
+    "sharp": "^0.35.6",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2",
     "zod": "^4.6.7"
   },
-  "type": "module"
+  "type": "module",
+  "devDependencies": {
+    "@types/multer": "^2.3.0"
+  }
 }
