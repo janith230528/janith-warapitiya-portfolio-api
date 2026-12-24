@@ -4,7 +4,9 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { env } from "./env.js";
 
-const adapter = new PrismaPg({
+import pg from "pg";
+export const poolLimit=5;
+export const pool = new pg.Pool({
   connectionString: env.DATABASE_URL,
 
   ssl: {
@@ -15,11 +17,12 @@ const adapter = new PrismaPg({
     rejectUnauthorized: true,
   },
 
-  max: 5,
+  max: poolLimit,
 
   connectionTimeoutMillis: 10000,
 });
 
+const adapter = new PrismaPg(pool,{disposeExternalPool:true});
 export const prisma = new PrismaClient({
   adapter,
 

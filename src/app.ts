@@ -5,7 +5,9 @@ import { rateLimit } from "express-rate-limit";
 import { env } from "./config/env.js";
 import routes from "./routes/index.js";
 
+import {measure} from "./controllers/monitor.js";
 const app = express();
+app.use(measure);
 
 app.use(helmet());
 
