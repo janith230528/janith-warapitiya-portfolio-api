@@ -8,7 +8,13 @@ const envSchema = z.object({
     .enum(["development", "production", "test"])
     .default("development"),
 
-  CLIENT_URL: z.string().url()
+  CLIENT_URL: z.url(),
+
+  DATABASE_URL: z.url({
+    protocol: /^postgres(ql)?$/,
+  }),
+
+  DATABASE_SSL_CERT_PATH: z.string().min(1),
 });
 
 export const env = envSchema.parse(process.env);
