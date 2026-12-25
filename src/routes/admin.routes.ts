@@ -1,6 +1,7 @@
-import { Router } from "express";
+import { Router, type Request } from "express";
 import { rateLimit } from "express-rate-limit";
-import { timingSafeEqual } from "node:crypto";
+import { randomBytes, timingSafeEqual } from "node:crypto";
+import { env } from "../config/env.js";
 import { config } from "dotenv";
 import { z } from "zod";
 import { prisma } from "../config/database.js";
@@ -24,18 +25,80 @@ router.use((req, res, next) => {
   }
   next();
 });
-router.use(
-  rateLimit({ windowMs: 60000, limit: 10, skipSuccessfulRequests: true }),
-);
-router.use((req, res, next) => {
+
+// A restart invalidates sessions alongside any change to the local key.
+const lifetime = 8 * 60 * 60 * 1000;
+const sessions = new Map<string, number>();
+const cookie = "portfolio_studio";
+const client = new URL(env.CLIENT_URL).origin;
+const loginLimit = rateLimit({ windowMs: 60000, limit: 10, skipSuccessfulRequests: true });
+
+function validKey(req: Request) {
   const supplied = Buffer.from(req.get("authorization") ?? "");
   const expected = Buffer.from("Bearer " + key);
-  if (
-    supplied.length !== expected.length ||
-    !timingSafeEqual(supplied, expected)
-  ) {
-    return res.sendStatus(401);
+  return supplied.length === expected.length && timingSafeEqual(supplied, expected);
+}
+
+function sessionId(req: Request) {
+  return req.headers.cookie?.split(/;\s*/)
+    .find((part) => part.startsWith(cookie + "="))?.slice(cookie.length + 1);
+}
+
+function cookieOptions(req: Request) {
+  return {
+    path: "/api/v1/admin",
+    httpOnly: true,
+    sameSite: "strict" as const,
+    secure: req.secure,
+  };
+}
+
+router.use((req, res, next) => {
+  // Only the configured frontend may create or use a browser session.
+  const browser = req.get("origin") === client && req.get("X-Portfolio-Studio") === "1";
+  if (!browser && (req.get("origin") || !req.get("authorization"))) {
+    return res.sendStatus(403);
   }
+  const now = Date.now();
+  sessions.forEach((expiry, id) => {
+    if (expiry <= now) sessions.delete(id);
+  });
+  res.locals.browser = browser;
+  res.locals.authenticated = browser && sessions.has(sessionId(req) ?? "");
+  next();
+});
+
+router.use("/session", (_req, res, next) => {
+  if (!res.locals.browser) return res.sendStatus(403);
+  next();
+});
+router.get("/session", (_req, res) => {
+  res.json({ authenticated: res.locals.authenticated });
+});
+router.delete("/session", (req, res) => {
+  sessions.delete(sessionId(req) ?? "");
+  res.clearCookie(cookie, cookieOptions(req));
+  res.sendStatus(204);
+});
+router.post("/session", loginLimit, (req, res) => {
+  if (!validKey(req)) return res.sendStatus(401);
+  sessions.delete(sessionId(req) ?? "");
+  const value = randomBytes(32).toString("hex");
+  sessions.set(value, Date.now() + lifetime);
+  res.cookie(cookie, value, { ...cookieOptions(req), maxAge: lifetime });
+  res.sendStatus(204);
+});
+
+// Preserve direct local API access for existing bearer-key clients.
+router.use((req, res, next) => {
+  if (req.get("authorization")) {
+    return loginLimit(req, res, (error) => {
+      if (error) return next(error);
+      if (!validKey(req)) return res.sendStatus(401);
+      next();
+    });
+  }
+  if (!res.locals.authenticated) return res.sendStatus(401);
   next();
 });
 
